@@ -4,8 +4,8 @@
 
 This repository contains my submission for the AI-101 assignment. I completed one task from each pool:
 *   **Pool A:** Task A1 (Breast Cancer Diagnosis)
-*   **Pool B:** Task B1 (Fake Job Postings)
-*   **Pool C:** Task C1 (English to Urdu Translation)
+*   **Pool B:** Task B3 (Fake Job Postings)
+*   **Pool C:** Task C2 (English to Urdu Translation)
 
 ## Contents
 *   3 Jupyter Notebooks (`.ipynb`) with all code and outputs.
